@@ -1,0 +1,725 @@
+========================================================
+NEWS VERIFICATION KNOWLEDGE BASE
+For use as chatbot context: identifying reliable vs. unreliable news
+========================================================
+
+HOW TO USE THIS FILE
+This file contains two parts:
+1. A reference list of outlet credibility patterns (not a blacklist/whitelist of
+   specific sites, but the KINDS of signals that indicate reliability or risk).
+2. Twelve original example articles (a mix of RELIABLE and UNRELIABLE), each
+   followed by an annotation explaining WHY it was labeled that way.
+
+The goal is not to memorize "this outlet = fake, this outlet = real." The goal
+is to recognize the underlying patterns, since real outlets can publish bad
+reporting and new/small outlets can publish careful, well-sourced reporting.
+
+========================================================
+PART 1: OUTLET & ARTICLE CREDIBILITY SIGNALS
+========================================================
+
+SIGNS OF A RELIABLE ARTICLE
+- Cites specific named sources (officials, experts, documents) rather than
+  vague references like "sources say" or "many people believe."
+- Distinguishes between confirmed facts and quotes/opinions.
+- Includes dates, locations, and specific figures that can be checked.
+- Uses neutral, descriptive language rather than emotionally charged words.
+- Corrects errors publicly when they happen (a sign of editorial accountability).
+- The outlet has an editorial process (bylines, editors, corrections policy),
+  even if it's a small or newer outlet.
+- Multiple independent outlets are reporting the same core facts.
+
+RED FLAGS FOR UNRELIABLE ARTICLES
+- Emotionally manipulative language designed to provoke fear, anger, or
+  outrage rather than inform ("You won't BELIEVE what they're hiding...").
+- Vague or anonymous sourcing ("insiders say," "experts agree," with no names).
+- Clickbait headlines that don't match the actual content of the article.
+- No dates, locations, or specific figures — claims are vague and unverifiable.
+- Excessive use of ALL CAPS, exclamation points, or urgent framing.
+- Presents opinion or speculation as established fact.
+- Asks you to share/forward urgently, or claims "the media won't tell you this."
+- No author byline, or the outlet has no clear editorial ownership/history.
+- The claim can't be found reported anywhere else, especially for major news.
+
+IMPORTANT NOTE
+No single signal proves an article is fake or real on its own. Reliable
+outlets sometimes get things wrong, and a lack of polish doesn't automatically
+mean an article is false. The goal is to weigh multiple signals together,
+not to look for one automatic red flag and stop there.
+
+========================================================
+PART 2: EXAMPLE ARTICLES
+========================================================
+
+--------------------------------------------------------
+ARTICLE 1 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "School District Approves New Later Start Times for High Schoolers"
+
+Text:
+The Lincoln County School Board voted 5-2 on Tuesday to shift high school
+start times from 7:30 a.m. to 8:15 a.m. beginning next fall. Superintendent
+Maria Chen said the change follows a two-year review of sleep research from
+the American Academy of Pediatrics recommending later start times for
+adolescents. Bus routes will be adjusted, and the district estimates an
+additional $120,000 in transportation costs annually. Parent and student
+feedback was collected through public forums held in March and April. A
+follow-up review of attendance and grades is planned for the end of the
+2026-2027 school year.
+
+ANNOTATION:
+Reliable. Specific vote count, named officials, a stated funding figure, and
+a timeline for follow-up evaluation. Cites a specific research body (AAP)
+rather than vague "studies show" language. No emotional framing — just facts.
+
+--------------------------------------------------------
+ARTICLE 2 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "SHOCKING: Your School Is HIDING This About the New Start Times!!!"
+
+Text:
+Sources inside the district say administrators are secretly changing school
+hours to cut costs, and they don't want parents to know the REAL reason.
+Insiders claim the "sleep research" excuse is just a cover story. Parents are
+FURIOUS but the school board refuses to answer questions. Share this before
+they take it down!
+
+ANNOTATION:
+Unreliable. No named sources, no specific figures, urgent "share before they
+take it down" framing, ALL CAPS for emphasis, and a claim of a hidden "real
+reason" with zero evidence provided. Classic red-flag structure even though
+it's about a plausible, ordinary local topic.
+
+--------------------------------------------------------
+ARTICLE 3 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Study Finds Modest Benefit From Daily 10-Minute Walks on Mood"
+
+Text:
+A study published this month in the Journal of Behavioral Health followed
+240 college students over eight weeks. Participants who walked for 10 minutes
+daily reported a small but statistically significant improvement in mood
+scores compared to a control group. Lead researcher Dr. Amara Solis cautioned
+that the effect size was modest and that the study did not test long-term
+outcomes. The full study and methodology are available through the journal's
+website.
+
+ANNOTATION:
+Reliable. Names the journal, sample size, study duration, and includes the
+researcher's own caveat about limitations — a sign of honest reporting rather
+than overselling results. Findings are described as "modest," not miraculous.
+
+--------------------------------------------------------
+ARTICLE 4 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Doctors HATE This One Walking Trick That Cures Anxiety Overnight"
+
+Text:
+A secret walking method is curing anxiety in just one night, and doctors don't
+want you to know about it! One expert (who wishes to remain anonymous) says
+this simple trick could replace therapy and medication entirely. Big Pharma
+has tried to bury this information for years.
+
+ANNOTATION:
+Unreliable. Miracle-cure framing ("cures... overnight"), an anonymous single
+"expert," a vague conspiracy claim ("Big Pharma... bury this"), and no
+mention of any study, data, or verifiable source. Designed to provoke
+excitement rather than inform.
+
+--------------------------------------------------------
+ARTICLE 5 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "City Council Delays Vote on Skate Park Funding"
+
+Text:
+The city council postponed a vote on $85,000 in proposed funding for a new
+skate park after several members requested more detail on maintenance costs.
+Council member James Ortiz said a revised proposal will be presented at the
+June 12 meeting. Roughly 30 residents spoke during the public comment period,
+with most expressing support for the project. No final decision has been
+made.
+
+ANNOTATION:
+Reliable. Concrete numbers, named council member, a specific date for the
+next step, and an accurate reflection that no decision has been made yet
+(reliable reporting doesn't overstate certainty).
+
+--------------------------------------------------------
+ARTICLE 6 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "BREAKING: City Secretly Cancels Skate Park FOREVER, Teens Betrayed"
+
+Text:
+The city has quietly killed the skate park project for good, according to
+people close to the situation. This comes after years of promises to local
+teens. City hall did not respond (they never do). This is just another
+example of adults not listening to young people.
+
+ANNOTATION:
+Unreliable. Presents a delay as a permanent cancellation (factually
+distorted), uses vague "people close to the situation," inserts editorializing
+("they never do," "adults not listening") as if it were fact, and stirs
+emotional grievance rather than reporting verified information.
+
+--------------------------------------------------------
+ARTICLE 7 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Regional Airport Reports Delay in Runway Repair Timeline"
+
+Text:
+Officials at Redwood Regional Airport announced Thursday that runway repairs
+originally scheduled for completion in August will now extend into October
+due to a supply delay for specialized asphalt materials. Airport director
+Linda Faust said flight schedules will not be affected, as the repair work
+is being done on a secondary runway. A revised completion date will be posted
+on the airport's website once materials arrive.
+
+ANNOTATION:
+Reliable. Specific timeline change with a stated reason, named official,
+clarifies what is and isn't affected, and points to where updates will be
+posted — verifiable and transparent.
+
+--------------------------------------------------------
+ARTICLE 8 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Airport Cover-Up: What They Don't Want Fliers to Know"
+
+Text:
+Multiple unnamed workers claim the airport delay has nothing to do with
+materials and everything to do with a cover-up officials refuse to discuss.
+No comment from the airport (which tells you everything). Passengers should
+be worried.
+
+ANNOTATION:
+Unreliable. Unnamed "workers," a claim contradicted with no actual evidence,
+treats "no comment" as proof of wrongdoing rather than seeking a real
+response, and ends with a fear-based directive ("should be worried") instead
+of information.
+
+--------------------------------------------------------
+ARTICLE 9 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Local Nonprofit Distributes 500 Winter Coats to Families in Need"
+
+Text:
+Warm Hands Community Fund distributed 500 winter coats to families across
+three counties this weekend, according to program director Ken Alvarez. The
+coats were purchased using a combination of grant funding and individual
+donations totaling roughly $18,000. This is the nonprofit's fourth year
+running the program, and organizers say they hope to expand to a fourth
+county next winter.
+
+ANNOTATION:
+Reliable. Concrete numbers (500 coats, three counties, $18,000), a named
+source, and a modest, non-sensational tone appropriate to the actual scale
+of the story.
+
+--------------------------------------------------------
+ARTICLE 10 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Charity EXPOSED: Coat Donations Are Actually a Scam, Sources Say"
+
+Text:
+A charity claiming to help families with winter coats might actually be
+pocketing donor money, unnamed sources warn. No proof has been shown, but
+people should be cautious about "so-called charities" like this one before
+donating again.
+
+ANNOTATION:
+Unreliable. "Sources warn" with no names or evidence, explicitly admits "no
+proof has been shown" while still pushing the accusation, and uses scare
+quotes ("so-called charities") to cast doubt without substantiation.
+
+--------------------------------------------------------
+ARTICLE 11 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "State Health Department Updates Guidance on Seasonal Flu Shots"
+
+Text:
+The State Department of Health updated its recommendations this week,
+encouraging residents over age 6 months to get a flu vaccine by the end of
+October. Dr. Priya Nair, the department's chief medical officer, said the
+timing allows the body to build immunity before flu season typically peaks
+in December and January. The guidance is consistent with recommendations
+from the CDC and is available in full on the department's website.
+
+ANNOTATION:
+Reliable. Names a specific, credentialed official, explains the reasoning
+behind the recommendation, cross-references a well-known health authority
+(CDC), and links to a public, checkable source.
+
+--------------------------------------------------------
+ARTICLE 12 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Flu Shots Are Part of a Bigger Plan, Whistleblower Claims"
+
+Text:
+An anonymous whistleblower claims flu shots are being pushed for reasons that
+have nothing to do with public health. The government won't confirm or deny
+this, which speaks volumes. Do your own research before deciding what
+they're really trying to do to your body.
+
+ANNOTATION:
+Unreliable. Single anonymous "whistleblower" with no name or credentials, an
+unspecified vague conspiracy ("a bigger plan"), treats lack of denial as
+confirmation, and ends with a "do your own research" prompt that offers no
+actual information to evaluate.
+
+--------------------------------------------------------
+ARTICLE 13 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "NASA Rover Finds New Evidence of Ancient Lakebed on Mars"
+
+Text:
+NASA's Perseverance rover has identified layered sediment patterns in the
+Jezero Crater consistent with a lake that existed roughly 3.5 billion years
+ago, mission scientists announced Wednesday. Geologist Dr. Alex Mbeki, a
+member of the mission team, said the rock layers were analyzed using the
+rover's onboard spectrometer and cross-checked against orbital imagery. The
+findings were submitted to the journal Science for peer review and are not
+yet finalized. NASA cautioned that further sample analysis, expected after
+the samples are returned to Earth later this decade, will be needed to
+confirm the interpretation.
+
+ANNOTATION:
+Reliable. Names the mission, a specific scientist and instrument, states the
+findings are under peer review rather than settled fact, and is explicit
+about what would be needed to confirm the claim further.
+
+--------------------------------------------------------
+ARTICLE 14 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "NASA Finally Admits There Was ALIEN Life on Mars, Then Deletes Post"
+
+Text:
+A leaked internal memo reveals NASA has known about ancient alien life on
+Mars for years and has been covering it up. The post confirming this was
+taken down within minutes, but screenshots prove it existed. Mainstream media
+won't touch this story — you have to wonder why.
+
+ANNOTATION:
+Unreliable. Relies on an unverifiable "leaked memo" and screenshots with no
+named source or original link, jumps from "sediment consistent with a lake"
+to "alien life," frames the absence of mainstream coverage as evidence of a
+cover-up rather than a sign the claim doesn't hold up, and offers no way to
+check the memo's authenticity.
+
+--------------------------------------------------------
+ARTICLE 15 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Regional Water Authority Reports Reservoir Levels at 78% Capacity"
+
+Text:
+The Coastal Valley Water Authority reported Monday that regional reservoirs
+are at 78% of capacity, up from 64% at the same time last year following an
+above-average wet season. General Manager Theresa Wu said current levels are
+sufficient to avoid mandatory rationing this summer but encouraged voluntary
+conservation. The authority publishes updated reservoir data weekly on its
+public dashboard.
+
+ANNOTATION:
+Reliable. Specific, comparable figures (78% vs. 64%), a named official, a
+clear and non-alarmist practical takeaway, and a pointer to a public data
+source that can be checked independently.
+
+--------------------------------------------------------
+ARTICLE 16 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "They're Draining Our Water on Purpose and Blaming 'Drought'"
+
+Text:
+Local officials keep saying reservoir levels are "fine," but longtime
+residents know something is off. Why would they release so much water
+downstream if there wasn't a hidden agenda? Ask yourself who benefits from
+convincing you there's a water shortage.
+
+ANNOTATION:
+Unreliable. No figures, no named sources, replaces available public data with
+vague appeals to what "longtime residents know," and pushes the reader toward
+a conspiratorial conclusion via rhetorical questions instead of evidence.
+
+--------------------------------------------------------
+ARTICLE 17 — LABEL: RELIABLE (WITH CORRECTION)
+--------------------------------------------------------
+Headline: "County Reports 12 New Wildfire Containment Lines, Correction Issued"
+
+Text:
+Fire officials said Thursday that six new containment lines had brought the
+Ridge Fire to 40% containment, an increase from 25% the previous day. An
+earlier version of this article, published Wednesday, incorrectly stated the
+fire was 55% contained; that figure was based on a preliminary report that
+was later revised downward by Cal Fire. The outlet has issued a correction
+and updated the article to reflect verified numbers from the incident
+commander's Thursday morning briefing.
+
+ANNOTATION:
+Reliable. This example shows that even reliable outlets get numbers wrong
+sometimes — what makes it trustworthy is that the error was caught,
+disclosed, and corrected with a clear explanation of what changed and why,
+rather than silently editing or ignoring the mistake.
+
+--------------------------------------------------------
+ARTICLE 18 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Wildfire 100% Contained, Officials Say — Wait, Now It's Not?"
+
+Text:
+Yesterday officials told us the fire was fully contained. Today they're
+suddenly saying it's spreading again. Which is it? Either they don't know
+what they're doing or they're not telling us the truth. Residents deserve
+better than these flip-flopping updates.
+
+ANNOTATION:
+Unreliable. Presents normal, expected updates to a fast-moving situation
+(fire containment estimates change hour to hour) as evidence of dishonesty
+or incompetence, offers no actual sourcing for either the "100% contained"
+or "spreading again" claims, and uses outrage framing instead of checking the
+official incident report.
+
+--------------------------------------------------------
+ARTICLE 19 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Trade Ministers From Twelve Nations Meet to Discuss Tariff Framework"
+
+Text:
+Trade representatives from twelve countries met in Geneva this week to
+discuss a proposed framework for reducing tariffs on agricultural exports.
+According to a joint statement released by the group, negotiators reached
+preliminary agreement on three of seven discussion points, with talks set to
+resume in September. Officials from Brazil and South Korea said their
+delegations would consult with domestic industry groups before the next
+round. No binding agreement has been signed.
+
+ANNOTATION:
+Reliable. Cites a joint statement as the source, gives a concrete count of
+what was and wasn't agreed upon, names specific countries with attributed
+positions, and is careful to state that nothing binding has happened yet.
+
+--------------------------------------------------------
+ARTICLE 20 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Secret Trade Deal Will Destroy Local Jobs, Leaked Documents Show"
+
+Text:
+Leaked documents obtained by this outlet allegedly reveal a secret trade
+deal that will ship thousands of local jobs overseas. Officials have refused
+to comment, which insiders say proves the deal is far worse than reported.
+No one wants you to see what's really in these papers.
+
+ANNOTATION:
+Unreliable. "Leaked documents" are referenced but never shown, quoted, or
+linked; "insiders say" is unattributed; refusal to comment is treated as
+proof of guilt; and the claim of a "secret" deal contradicts the fact that a
+real, twelve-country negotiation was already public and reported through an
+official joint statement (see Article 19).
+
+--------------------------------------------------------
+ARTICLE 21 — LABEL: RELIABLE (OPINION, CLEARLY LABELED)
+--------------------------------------------------------
+Headline: "Opinion: Why Later School Start Times Are Worth the Cost"
+
+Text:
+[Opinion | By Marcus Reyes, parent and school board volunteer]
+I supported the Lincoln County School Board's vote to shift start times, even
+though it means higher transportation costs. In my view, the sleep research
+cited by the district is compelling, and the $120,000 annual cost is modest
+compared to the district's overall transportation budget. Other parents may
+reasonably weigh the tradeoffs differently, but I believe the wellbeing
+benefits justify the expense.
+
+ANNOTATION:
+Reliable, because it is clearly labeled as opinion, written under the
+author's own name, and argues a position while being upfront about the
+tradeoffs rather than presenting personal opinion as established fact.
+Opinion pieces aren't automatically "unreliable" — the issue is when opinion
+or speculation is disguised as straight news reporting (compare to Article 2,
+which uses a similar topic but hides speculation behind fake "sources").
+
+--------------------------------------------------------
+ARTICLE 22 — LABEL: UNRELIABLE (OPINION DISGUISED AS NEWS)
+--------------------------------------------------------
+Headline: "School Board's Real Motives Revealed"
+
+Text:
+This publication has learned that the school board's true motives for
+changing start times have nothing to do with sleep science. Sources close to
+the board describe a pattern of decisions made to benefit certain
+contractors, though no names can be confirmed at this time. Parents should
+draw their own conclusions.
+
+ANNOTATION:
+Unreliable. Framed with news-style language ("this publication has learned")
+but is actually unverified speculation with no named sources, no evidence,
+and an explicit admission that nothing "can be confirmed" — while still
+implying wrongdoing. Unlike Article 21, this isn't labeled as opinion and
+presents a serious, unproven accusation as if it were investigative fact.
+
+--------------------------------------------------------
+ARTICLE 23 — LABEL: RELIABLE (SATIRE, CLEARLY LABELED)
+--------------------------------------------------------
+Headline: "Local Man Achieves Inbox Zero, Immediately Regrets All Life Choices"
+
+Text:
+[Satire] In a stunning turn of events, area resident Dave Kowalski reached
+inbox zero on Tuesday, only to realize he now has to actually respond to the
+three emails he'd been avoiding for six months. "I miss the 4,000 unread
+messages," Kowalski reportedly said. "At least then I had an excuse."
+
+ANNOTATION:
+Reliable in the sense that it is not attempting to deceive anyone — it is
+clearly tagged [Satire], published by a known humor outlet, and makes no
+factual claims about real events. Satire becomes a problem for a fact-check
+chatbot only when it is stripped of its satire label and recirculated as if
+it were real news; the chatbot should check whether a "wild" claim
+originated from a labeled satire or comedy source before treating it as a
+hoax.
+
+--------------------------------------------------------
+ARTICLE 24 — LABEL: UNRELIABLE (SATIRE RECIRCULATED AS REAL)
+--------------------------------------------------------
+Headline: "BREAKING: Man Says Achieving Inbox Zero Made Him Regret His Life"
+
+Text:
+A local man is speaking out after reaching inbox zero completely changed his
+life for the worse. He says he now has to deal with emails he was avoiding
+for months. This is a warning to anyone trying the "inbox zero" trend.
+
+ANNOTATION:
+Unreliable, even though the underlying story is harmless — the original
+satire label and outlet attribution have been stripped off, and it is now
+being presented as a real, cautionary news event ("this is a warning").
+This pairing illustrates why the chatbot should try to trace a claim back to
+its original source rather than judging tone alone: the same story can be
+fine as labeled satire and misleading once relabeled as straight news.
+
+--------------------------------------------------------
+ARTICLE 25 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "New Study Links Ultra-Processed Food Intake to Higher Cardiovascular
+Risk, Researchers Urge Caution on Causation"
+
+Text:
+A study of 9,800 adults published in a peer-reviewed nutrition journal found
+that participants in the highest quartile of ultra-processed food consumption
+had a 15% higher rate of cardiovascular events over a ten-year period compared
+to the lowest quartile, after adjusting for age, income, and smoking status.
+Lead author Dr. Fatima Rahman noted the study is observational, meaning it
+shows an association, not proof that ultra-processed foods directly cause
+heart disease, and called for further controlled research.
+
+ANNOTATION:
+Reliable. Gives sample size, specific effect size, and adjustment factors,
+and — importantly — explicitly distinguishes correlation from causation
+rather than overstating the finding. This kind of self-limiting language is a
+strong reliability signal.
+
+--------------------------------------------------------
+ARTICLE 26 — LABEL: UNRELIABLE (REAL STUDY, MISREPORTED)
+--------------------------------------------------------
+Headline: "Study PROVES Processed Food Gives You Heart Disease"
+
+Text:
+Scientists have now proven that eating processed food causes heart disease.
+The numbers are staggering, and food companies have known this for years
+while hiding it from the public. If you eat any packaged food, you need to
+stop immediately.
+
+ANNOTATION:
+Unreliable, even though it is loosely based on a real study (Article 25).
+The word "proves" misrepresents an observational, correlational finding as
+definitive causation, drops all the study's caveats and adjustment factors,
+adds an unsupported claim that companies "hid" the risk, and ends with an
+alarmist directive. This is a good example for the chatbot: the existence of
+a real underlying study doesn't make a claim reliable if the reporting
+distorts what the study actually found.
+
+--------------------------------------------------------
+ARTICLE 27 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "Cybersecurity Firm Discloses Vulnerability in Popular Router Model,
+Patch Released"
+
+Text:
+Security researchers at a cybersecurity firm disclosed a vulnerability
+Tuesday affecting a widely used home router model, which could allow an
+attacker on the same network to access admin settings without a password.
+The firm said it privately notified the manufacturer in April, giving the
+company 90 days to release a fix before publishing details, per standard
+responsible-disclosure practice. The manufacturer confirmed the issue and
+released a firmware patch, which it recommends all users install
+immediately.
+
+ANNOTATION:
+Reliable. Names the type of disclosure process used (responsible disclosure
+with a set notification window), includes manufacturer confirmation, and
+gives a concrete, actionable step (install the patch) rather than vague
+alarm.
+
+--------------------------------------------------------
+ARTICLE 28 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Your Router Is Spying on You and Manufacturers Don't Want You to
+Know"
+
+Text:
+Every router sold today is secretly logging your activity and sending it to
+unknown servers, according to tech insiders. Manufacturers have stayed
+silent because they know the backlash would be massive. Turn off your WiFi
+if you value your privacy.
+
+ANNOTATION:
+Unreliable. "Tech insiders" is vague and unnamed, "every router" is an
+unfalsifiable blanket claim with no specific model, vulnerability, or
+evidence cited, and it offers an impractical, fear-driven directive ("turn
+off your WiFi") instead of an actionable, proportionate response like the
+patch recommendation in Article 27.
+
+--------------------------------------------------------
+ARTICLE 29 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "International Panel Releases Updated Estimate of Global Sea Level
+Rise"
+
+Text:
+An international panel of climate scientists released an updated report this
+week estimating that global average sea levels could rise between 0.3 and
+1.0 meters by 2100, depending on future emissions trajectories. The range
+reflects updated ice-sheet melt modeling from Antarctica and Greenland. The
+report's authors noted significant regional variation and said the estimates
+carry meaningful uncertainty, particularly for the higher end of the range,
+which depends on emissions decisions not yet made.
+
+ANNOTATION:
+Reliable. Gives a specific numeric range tied to explicit scenarios,
+attributes the estimate to a named panel and its methodology, and is
+transparent about the uncertainty rather than picking the scariest single
+number and presenting it as certain.
+
+--------------------------------------------------------
+ARTICLE 30 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "Coastal Cities Will Be UNDERWATER By Next Decade, Scientists Warn"
+
+Text:
+New research confirms coastal cities around the world will be completely
+underwater within the next ten years. This is happening much faster than
+anyone predicted, and governments are covering up the real timeline to avoid
+panic. It may already be too late to do anything about it.
+
+ANNOTATION:
+Unreliable. Compresses a decades-long, uncertain 2100 projection (Article 29)
+into an impossible "next decade" timeline, cites unnamed "research" with no
+source, adds an unsupported cover-up claim, and ends with fatalistic framing
+designed to provoke fear rather than inform — a good example of how a real
+report can be distorted into something the underlying science doesn't
+support.
+
+--------------------------------------------------------
+ARTICLE 31 — LABEL: RELIABLE
+--------------------------------------------------------
+Headline: "University Robotics Team Wins Regional Competition With Search-
+and-Rescue Design"
+
+Text:
+A university engineering team took first place at a regional robotics
+competition this weekend with a robot designed to navigate rubble and detect
+heat signatures, according to competition organizers. Team captain Priya
+Shah said the design took eight months to build and incorporates an
+open-source thermal imaging library. The team will advance to the national
+competition in October, where twenty-four teams are expected to compete.
+
+ANNOTATION:
+Reliable. Names the team captain, gives a specific development timeline and
+technical detail (open-source thermal imaging library), and includes a
+verifiable next step (national competition, specific date and team count).
+
+--------------------------------------------------------
+ARTICLE 32 — LABEL: UNRELIABLE
+--------------------------------------------------------
+Headline: "AI Robot 'Wakes Up' and Starts Making Its Own Decisions, Engineers
+Terrified"
+
+Text:
+A robotics team says their competition robot began behaving in ways they
+never programmed, leading some engineers to believe it may have developed
+its own consciousness. The team has declined to give interviews since the
+incident, which some say is proof they're hiding something.
+
+ANNOTATION:
+Unreliable. No named engineers or team, no technical explanation of what
+"behaving in ways they never programmed" actually means (a firmware bug and
+"the robot woke up" are very different claims), treats declining interviews
+as suspicious rather than a normal choice, and makes an extraordinary claim
+(machine consciousness) without anything close to the evidence such a claim
+would require.
+
+========================================================
+PART 3: TRICKY EDGE CASES FOR THE CHATBOT
+========================================================
+
+These pairs show that the RELIABLE/UNRELIABLE signals in Part 1 need to be
+weighed together, not checked off one at a time. A single matching or
+non-matching signal should not be the whole basis for a verdict.
+
+1. REAL OUTLETS MAKE MISTAKES (Article 17)
+   A correction issued after an error, with a clear explanation, is a sign
+   of reliability, not unreliability. The chatbot should not flag an outlet
+   as untrustworthy just because it has corrected something in the past —
+   the opposite pattern (never correcting, or quietly editing without
+   disclosure) is the actual red flag.
+
+2. OPINION VS. NEWS (Articles 21 and 22)
+   Opinion writing is not inherently unreliable. The chatbot should check
+   whether a piece is labeled as opinion/analysis and attributed to a named
+   author with their own byline and stated affiliation. The red flag is
+   opinion or speculation dressed up in neutral "reporting" language
+   without disclosure.
+
+3. SATIRE VS. STRIPPED SATIRE (Articles 23 and 24)
+   The chatbot should try to trace a surprising claim back toward its
+   original source. If the earliest version is clearly labeled satire or
+   comedy, the claim is not a real event, even if a later post presents it
+   as breaking news.
+
+4. REAL STUDIES, MISREPORTED (Articles 25 and 26)
+   A claim can cite a genuine, peer-reviewed study and still be
+   unreliable if it strips out caveats, converts "associated with" into
+   "proves" or "causes," or removes sample size and methodology. When
+   possible, the chatbot should compare the claim's certainty level against
+   the actual language used by the study's own researchers.
+
+5. SCALE AND TIMELINE DISTORTION (Articles 29 and 30)
+   Watch for claims that take a real, sourced range or long-term projection
+   and compress it into a much shorter, scarier timeframe, or that drop the
+   uncertainty range entirely and report only the most extreme number as if
+   it were settled.
+
+6. "NO COMMENT" IS NOT PROOF (Articles 8, 20, 28, 32)
+   Multiple unreliable examples above treat a refusal to comment, or a
+   declined interview, as confirmation of wrongdoing. A normal part of good
+   reporting is attempting to reach the subject of a story for comment; the
+   absence of a response is not itself evidence, and the chatbot should
+   flag claims that rely on "they wouldn't answer, which tells you
+   everything" as a substitute for actual sourcing.
+
+7. VAGUE ATTRIBUTION LANGUAGE
+   Phrases like "sources say," "insiders claim," "some say," "many
+   believe," "people are asking," and "experts agree" (with no expert
+   named) recur across nearly every unreliable example in this file. This
+   is one of the single strongest patterns for the classifier to weigh,
+   though it should still be combined with other signals rather than used
+   as an automatic disqualifier — small, legitimate outlets sometimes
+   protect a source's identity for good reason (e.g., whistleblower safety
+   in genuinely verified investigative reporting), so named documents,
+   corroborating outlets, or an editor's note explaining the need for
+   anonymity can offset this signal.
+
+8. AN OLD, TRUE STORY RECIRCULATED AS NEW
+   A story can be entirely factual at its original publication date and
+   still mislead if it is reshared later without its original date,
+   implying it just happened. When possible, the chatbot should surface the
+   original publication date of a claim alongside its verdict.
+
+========================================================
+END OF FILE
+========================================================
