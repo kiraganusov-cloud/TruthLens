@@ -3,3 +3,4 @@ huggingface_hub
 sentence-transformers
 torch
 numpy
+python-dotenv

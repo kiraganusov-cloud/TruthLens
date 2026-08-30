@@ -1,7 +1,27 @@
+from dotenv import load_dotenv
 import gradio as gr
 from huggingface_hub import InferenceClient
+import os
+import requests
 from sentence_transformers import SentenceTransformer
 import torch
+
+load_dotenv()
+API_KEY = os.environ["GOOGLE_FACTCHECK_KEY"]
+
+URL = "https://factchecktools.googleapis.com/v1alpha1/claims:search"
+
+
+def search_factchecks(query):
+    params = {
+        "query": query,
+        "key": API_KEY,
+        "languageCode": "en",
+        "pageSize": 5,
+    }
+    r = requests.get(URL, params=params, timeout=10)
+    r.raise_for_status()
+    return r.json()
 
 
 model = SentenceTransformer('all-MiniLM-L6-v2')
@@ -55,22 +75,38 @@ def get_top_chunks(query, chunk_embeddings, text_chunks):
     return top_chunks
 
 def respond(message, history):
+    data = search_factchecks(message)
+    claims = data.get("claims", [])
 
-    info = get_top_chunks(message, embeddings, cleaned_chunks)
-    
-    messages = [{"role": "system", "content": f"You are a fact checker that bases your answers on the following texts {info}. You are succint and precise."}]
-    
-    if history:
-        messages.extend(history)
+    if claims:
+        messages = [{"role": "system", "content": f"You are a fact checker and you've checked some sources on the users query and this is the data you've found: {data}. You will share what you've found and link sources"}]
+
+        if history:
+            messages.extend(history)
+
+        messages.append({"role": "user", "content": message})
+
+        response = client.chat_completion(
+            messages,
+            max_tokens=300,
+            temperature=0.3
+        )
+
+    else:
+        info = get_top_chunks(message, embeddings, cleaned_chunks)
         
-    messages.append({"role": "user", "content": message})
-    
-    response = client.chat_completion(
-        messages,
-        max_tokens=300,
-        temperature=0.3
-    )
-    
+        messages = [{"role": "system", "content": f"You are a fact checker that bases your answers on the following texts {info}. You are succint and precise and provide your proffesional opinion."}]
+        
+        if history:
+            messages.extend(history)
+            
+        messages.append({"role": "user", "content": message})
+        
+        response = client.chat_completion(
+            messages,
+            max_tokens=300,
+            temperature=0.3
+        )    
     return response.choices[0].message.content.strip()
 
 
@@ -123,6 +159,16 @@ custom_theme = gr.themes.Soft(
     button_secondary_border_color="#D5DFC6", button_secondary_text_color=FOREST_DARK,
     link_text_color=FOREST_DARK, link_text_color_hover=PINE, link_text_color_visited=FOREST_DARK,
 )
+
+# Make dark mode render identically to light mode: copy every light value
+# onto its _dark counterpart, so nothing flips on a dark-set browser.
+for name in list(vars(custom_theme)):
+    if name.endswith("_dark"):
+        continue
+    value = getattr(custom_theme, name)
+    if isinstance(value, str) and hasattr(custom_theme, name + "_dark"):
+        setattr(custom_theme, name + "_dark", value)
+
 
 custom_css = """
 @import url('https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@600;700&display=swap');
@@ -193,9 +239,12 @@ custom_css = """
     padding: 14px 28px !important;
 }
 }
+.gradio-container, .light .gradio-container, .dark .gradio-container { color-scheme: light !important; }
+
 """
 
-with gr.Blocks(theme=custom_theme, css=custom_css) as demo:
+
+with gr.Blocks() as demo:
     gr.Image("TruthLens.png")
     gr.Markdown("""
     # Welcome to TruthLens
@@ -216,11 +265,11 @@ with gr.Blocks(theme=custom_theme, css=custom_css) as demo:
         <h3 style="text-align: center;">Here are some digital newspapers that are reliable with real information, supported by sources. </h6>
         """)
         
-        gr.Button(link="https://apnews.com/", link_target="_blank", value="Associated Press")
-        gr.Button(link="https://www.nytimes.com/", link_target="_blank", value="The New York Times")
-        gr.Button(link="https://www.theguardian.com/us", link_target="_blank", value="The Guardian")
-        gr.Button(link="https://www.wsj.com/", link_target="_blank", value="The Wall Street Journal (WSJ)")
-        gr.Button(link="https://www.washingtonpost.com/", link_target="_blank", value="The Washington Post")
-        gr.Button(link="https://www.reuters.com/", link_target="_blank", value="Reuters")
+        gr.Button(link="https://apnews.com/", link_target="_blank", value="Associated Press", elem_classes="resource-btn")
+        gr.Button(link="https://www.nytimes.com/", link_target="_blank", value="The New York Times", elem_classes="resource-btn")
+        gr.Button(link="https://www.theguardian.com/us", link_target="_blank", value="The Guardian", elem_classes="resource-btn")
+        gr.Button(link="https://www.wsj.com/", link_target="_blank", value="The Wall Street Journal (WSJ)", elem_classes="resource-btn")
+        gr.Button(link="https://www.washingtonpost.com/", link_target="_blank", value="The Washington Post", elem_classes="resource-btn")
+        gr.Button(link="https://www.reuters.com/", link_target="_blank", value="Reuters", elem_classes="resource-btn")
         
-demo.launch(ssr_mode=False)
+demo.launch(theme=custom_theme, css=custom_css, ssr_mode=False, share=True)
